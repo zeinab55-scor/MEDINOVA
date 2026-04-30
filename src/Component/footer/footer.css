@@ -1,0 +1,60 @@
+footer{
+    background-color: #1D2A4D;
+}
+.container hr{
+     border: none;
+    height: 4px;
+    background-color:  rgb(53, 87, 121);
+    width: 139px;
+    margin-left:13.8%;
+    margin-top: -20px;
+    opacity: 0.8;
+}
+.location,.email,.telp{
+    display: flex;
+    margin-top: 5px;
+}
+.location i,.email i,.telp i{
+    color:#13C5DD !important ;
+}
+.location h6,.email h6,.telp h6{
+    color: beige  ;
+}
+.address{
+    margin-top: 50px;
+}
+.quick_links a,.popular_links a{
+    text-decoration: none;
+    margin-left: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.quick_links p{
+    margin-top: -6px !important;
+}
+.icons i{
+      border: 2px solid #13C5DD;
+    width: 40px;
+   padding: 10px 0;
+   border-radius: 40px;
+   background-color: #13C5DD;
+   margin-left: -5px;
+   color: #fff;
+   margin-top: 10px;
+}
+ 
+.input-group .form-control{
+    height: 60px !important;
+   
+}
+.input-group button{
+    background-color: #13C5DD ;
+    border: none;
+    color: #fff;
+    font-weight: 600;
+}
+.icons h6{
+    color: #13C5DD;
+    font-weight: 600;
+    margin-bottom: 10px;
+}

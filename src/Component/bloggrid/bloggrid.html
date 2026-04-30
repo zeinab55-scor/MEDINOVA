@@ -1,0 +1,57 @@
+<div class="cards">
+    @for(blogs of bloglist;track  blogs.content){
+        <div class="card" style="width: 28rem;">
+  <img src="{{blogs.img}}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{blogs.header}}</h5>
+    <p class="card-text">{{blogs.content}}</p>
+     <hr>
+</div>
+<div class="poster">
+  <img src="user.jpg" alt="">
+  <h6>Mostafa</h6>
+  <i class="far fa-eye text-primary me-1" style="margin-left:170px;"> </i> 
+  <p>3456</p>
+  <i class="far fa-comment text-primary me-1" style="margin-left: 20px;"> </i> 
+  <p>333</p>
+
+ </div>
+</div>
+    }
+   <div class="above">
+    <button 
+  class="back-to-top" 
+  [class.show]="showBackToTop" 
+  (click)="scrollToTop()">
+ <i class="fa fa-arrow-up"></i>
+
+</button>
+
+      
+</div>
+@if(showMore){
+    @for(blog of bloglist2;track  blog.content){
+        <div class="card" style="width: 28rem;">
+  <img src="{{blog.img}}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{blog.header}}</h5>
+    <p class="card-text">{{blog.content}}</p>
+     <hr>
+</div>
+<div class="poster">
+  <img src="user.jpg" alt="">
+  <h6>Mostafa</h6>
+  <i class="far fa-eye text-primary me-1" style="margin-left:170px;"> </i> 
+  <p>3456</p>
+  <i class="far fa-comment text-primary me-1" style="margin-left: 20px;"> </i> 
+  <p>333</p>
+
+ </div>
+</div>
+    }
+}
+<button (click)="showcards()">{{showMore ? 'show Less' : 'Show More'}}</button>
+  
+
+
+</div>

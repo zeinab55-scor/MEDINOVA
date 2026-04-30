@@ -1,0 +1,200 @@
+<section class="about">
+    <div class="left-side">
+        <img src="about.jpg" alt="....">
+    </div>
+    <div class="right-side">
+        <h2>ABOUT US</h2><hr>
+    <h3>Best Medical Care For Yourself and Your Family</h3>
+    <p>At Medinova Hospital, we are committed to delivering exceptional healthcare with compassion, accuracy, and advanced medical expertise. Since our foundation, 
+        our goal has been to provide high-quality medical services 
+        that meet international standards and ensure the safety and
+         comfort of every patient who walks through our doors.
+        With a team of highly qualified doctors, nurses, and specialists,
+         we offer comprehensive medical care across various departments,
+          including emergency medicine, surgery, pediatrics, cardiology, 
+          laboratory testing, and advanced diagnostic services</p>
+       <div class="our-service">
+        <div class="qualified">
+            <i class="fa fa-3x fa-user-md text-primary mb-3"></i>
+            <h3>Qualified</h3>
+            <h4>Doctors</h4>
+        </div>
+<div class="emergency">
+    <i style="padding-left: 60px;" class="fa fa-3x fa-procedures text-primary mb-3"></i>
+    <h3 style="padding-left: 35px;">Emergency</h3>
+    <h4>Services</h4>
+</div>
+<div class="accurate">
+    <i style="padding-left: 65px;" class="fa fa-3x fa-microscope text-primary mb-3"></i>
+    <h3>Accurate</h3>
+    <h4>Testing</h4>
+</div>
+<div class="free">
+    <i style="padding-left: 67px;" class="fa fa-3x fa-ambulance text-primary mb-3"></i>
+    <h3 style="padding-left: 70px;">Free</h3>
+    <h4 style="padding-left: 40px;">Ambulance</h4>
+</div>
+       </div>
+    </div>
+      <div class="above">
+    <button 
+  class="back-to-top" 
+  [class.show]="showBackToTop" 
+  (click)="scrollToTop()">
+ <i class="fa fa-arrow-up"></i>
+
+</button>
+
+      
+</div>
+</section>
+<section class="find_doctors">
+<h5>EIND A DOCTOR</h5><hr>
+<h6>Find A Healthcare <span>Porfessionals</span></h6>
+<p>Find the right doctor for your needs with ease.
+Browse our experienced medical professionals across all specialties,
+ view their qualifications, and choose the doctor who’s right for you.
+ </p>
+ <div class="input-group mb-3 small-search">
+  <!-- Dropdown -->
+  <button class="btn   dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="margin-left: 400px;">
+   Department
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item"> Emergency</a></li>
+    <li><a class="dropdown-item"> Orthopedics</a></li>
+    <li><a class="dropdown-item"> Pediatrics</a></li>
+    <li><a class="dropdown-item">Neurology </a></li>
+    <li><a class="dropdown-item">Cardiology </a></li>
+
+  </ul>
+
+  <!-- Input -->
+  <input type="text" class="form-control" placeholder="Keyword" aria-label="Text input"  >
+
+  <!-- Button -->
+  <button class="btn search" type="button" style="margin-right: 500px;">
+    Search
+  </button>
+</div>
+
+</section>
+<section class="doctors">
+  <div class="header">
+       <h5>OUR DOCTORS</h5><hr>
+<h6>Qualified Healthcare <span> Professionals</span> </h6>
+  </div>
+<div class="contain">
+  <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div class="d-flex justify-content-center cardss">
+         <!-- card 1 start -->
+          <div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="team-2.jpg" class="  rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">Nabeil Samei</h5>
+        <h6>Pediatrics Specialist</h6>
+        <p class="card-text">Doctor Nabeil is a highly skilled pediatrician dedicated to providing compassionate care for children from newborns to adolescents.</p>
+        <hr>
+        <div class="icons">
+            <a  target="_blank"><i class="fab fa-twitter"></i></a>
+  <a   target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a   target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- card1 end -->
+ <!-- card2 start  -->
+  <div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="team-3.jpg" class="  rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+           <h5 class="card-title">Aya Mourad</h5>
+        <h6>General Surgeon Specialist</h6>
+        <p class="card-text">Doctor Aya  is an experienced general surgeon specializing in a wide range of surgical procedures for adults and children.</p>
+      <hr>
+        <div class="icons">
+            <a  target="_blank"><i class="fab fa-twitter"></i></a>
+  <a   target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a   target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- card2 end  -->
+         
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="d-flex justify-content-center cardss">
+        <!-- card3 start  -->
+         <div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="team-1.jpg" class="  rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+    <h5 class="card-title">Samei Mourad</h5>
+        <h6>General Surgeon Specialist</h6>
+        <p class="card-text">Doctor Aya  is an experienced general surgeon specializing in a wide range of surgical procedures for adults and children.</p>
+         <hr>
+        <div class="icons">
+            <a  target="_blank"><i class="fab fa-twitter"></i></a>
+  <a   target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a   target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- card3 end  -->
+ <!-- card 4 start  -->
+  <div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="team-2.jpg" class="  rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+  <h5 class="card-title">Nabeil Samei</h5>
+        <h6>Pediatrics Specialist</h6>
+        <p class="card-text">Doctor Nabeil is a highly skilled pediatrician dedicated to providing compassionate care for children from newborns to adolescents.</p>
+         <hr>
+        <div class="icons">
+            <a  target="_blank"><i class="fab fa-twitter"></i></a>
+  <a   target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a   target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- card4 end  -->
+        
+      </div>
+    </div>
+  </div>
+ 
+
+
+  <!-- الأزرار المخصصة -->
+  <button class="custom-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev"> <i class="fa-solid fa-arrow-left-long"></i></button>
+  <button class="custom-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">  <i class="fa-solid fa-arrow-right-long"></i></button>
+ 
+
+</div>
+</div>
+
+</section>

@@ -1,0 +1,396 @@
+ .Medical-Packages .header h5,.doctors .header h5{
+    color: #13C5DD;
+    font-size: 20px;
+    font-weight: 700;
+    margin-left: 42%;
+    margin-top: 80px;
+ }
+ .Medical-Packages .header hr {
+      border: none;
+    height: 4px;
+    background-color:  gray;
+    width: 170px;
+    margin-left:41.8%;
+    margin-top: -4px;
+    opacity: 0.8;
+ }
+ .Medical-Packages .header h6{
+     color: #1D2A4D;
+    font-size: 40px;
+    font-weight: 700;
+    margin-left:36%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    width: 30%;
+ }
+ .Medical-Packages .header span,.doctors .header span{
+    margin-left: 80px;
+ }
+ .Medical-Packages .contain .carousel{
+    margin-left: 180px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    width: 1100px;
+     position: relative;
+     z-index: 1000;
+ }
+.Medical-Packages .contain .card{
+     
+    border: none;
+    margin: 20px;
+    border-radius: 20px;
+    background-color: #EFF5F9;
+}
+ 
+ 
+ .Medical-Packages .contain p{
+    margin-left: 40px;
+  opacity: 0.9;
+  
+     
+ }
+.Medical-Packages .contain .button1 {
+    background-color: #13C5DD;
+    color: #fff  ;
+border: none;
+border-radius: 40px;
+height: 40px;
+width: 120px;
+transition: 0.6s ease;
+margin-left: 80px;
+margin-top: 10px;
+margin-bottom: 20px;
+}
+ .Medical-Packages .contain .button1:hover{
+    color: #000;
+     
+ }
+ .back-to-top {
+    background-color: #13C5DD;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    color: #fff;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    cursor: pointer;
+     display: none;  
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    transition: opacity 0.3s;
+}
+.back-to-top.show {
+    display: flex;
+}
+.Medical-Packages .container{
+    background-color: #13C5DD;
+    margin-left: 100px;
+    margin-right: 200px;
+    border-bottom-left-radius: 120px;
+    border-bottom-right-radius: 120px;
+    padding: 1px;
+    margin-top: 50px;
+     height: 300px;
+    position: absolute;
+    top: 90%;
+}
+ .Medical-Packages .contain .cards{
+    display: flex;
+ }
+.Medical-Packages .custom-prev,
+.Medical-Packages .custom-next {
+  position: static !important; /* يشيل وضعية Bootstrap */
+  background: #EFF5F9;
+   color: #13C5DD;
+  border: 2px solid #fff;
+  padding: 10px 20px;
+   font-size: 15px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin: 10px 5px;
+  transition: 0.6s ease;
+  width: 50px;
+  height: 50px;
+  opacity: 1;
+}
+
+.Medical-Packages .custom-prev i,
+.Medical-Packages .custom-next i {
+  color: #13C5DD;
+  font-size: 20px;
+}
+
+/* حركة بسيطة عند الـ hover */
+canvas.Medical-Packages .custom-prev:hover,
+.Medical-Packages .custom-next:hover {
+  background: #fff;
+}
+
+.Medical-Packages .custom-prev:hover i,
+ .Medical-Packages .custom-next:hover i {
+  color: #000;
+}
+
+ 
+.Medical-Packages .carousel-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+ 
+
+.Medical-Packages .image-container {
+  position: relative;
+}
+
+.Medical-Packages  .overlay { 
+  position: absolute;
+   top: 0;
+  left: 0; 
+   width: 100%; 
+    height: 205px;
+   background:rgba(29, 42, 77, .8);  
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+} 
+.Medical-Packages .contain .overlay h5{
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.Medical-Packages .contain .overlay h6{
+    font-size: 23px;
+}
+.Appointment{
+    display: flex;
+    background-color: #13C5DD;
+    margin-top: 70px;
+    
+}
+.Appointment .left h5{
+color:#fff ;
+margin-top: 70px;
+margin-left: 80px;
+}
+.Appointment .left hr{
+     border: none;
+    height: 4px;
+    background-color:  gray;
+    width: 120px;
+    margin-left:80px;
+    margin-top: -4px;
+    opacity: 0.8;
+}
+.Appointment .left h6{
+    font-size: 40px;
+    color: #1D2A4D;
+    font-weight: 750;
+    margin-left: 80px;
+    width: 60%;
+    margin-top: 20px;
+}
+.Appointment .left p{
+    color: #fff;
+    margin-left: 80px;
+    margin-top: 30px;
+    width: 50%;
+}
+.Appointment .left .buttons{
+     display: flex;
+    margin-bottom: 100px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.Appointment .left .button1{
+     width: 150px;
+    height: 50px;
+    color: #fff;
+    background-color: #1D2A4D;
+    border: none;
+    border-radius: 40px;
+    font-weight: 500;
+}
+.Appointment .left .button2{
+     width: 150px;
+    height: 50px;
+    color: #1D2A4D;
+    background-color: transparent;
+    border: 2px solid #1D2A4D;
+    border-radius: 40px;
+    margin-left: 20px;
+    font-weight: 500;
+}
+.Appointment .left .button2:hover{
+      color: #fff;
+    background-color: #1D2A4D;
+    border: none;
+}
+.Appointment .right{
+    background-color: #fff;
+    width: 1300px;
+    height: 400px;
+    margin-right: 200px;
+    margin-top: 100px;
+    border-radius: 20px;
+}
+.Appointment .right h6{
+    color: #1D2A4D;
+    font-size: 30px;
+    font-weight: 700;
+    margin-left: 115px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.Appointment .right select{
+    width: 250px;
+    margin-left: 20px;
+    height: 50px;
+    margin-bottom: 20px;
+    background-color: #EFF5F9 ;
+    border: none;
+    border-radius: 10px;
+}
+.Appointment .right input{
+    width: 250px;
+    height: 50px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+     background-color: #EFF5F9 ;
+    border: none;
+    border-radius: 10px;
+}
+.Appointment .right button{
+    width: 500px;
+    height: 50px;
+    border: none;
+    border-radius: 40px;
+    background-color: #13C5DD;
+    margin-left: 25px;
+    margin-top: 10px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+}
+.doctors .header h6{
+      color: #1D2A4D;
+    font-size: 40px;
+    font-weight: 700;
+    margin-left:36%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    width: 42%;
+}
+.doctors .header hr{
+       border: none;
+    height: 4px;
+    background-color:  gray;
+    width: 150px;
+    margin-left:41.8%;
+    margin-top: -4px;
+    opacity: 0.8;
+}
+.doctors .contain .card{
+    height: 300px;
+    margin-right: 50px;
+       background-color: #EFF5F9;
+}
+.doctors .contain img{
+    height: 300px;
+    width: 250px !important;
+}
+.doctors .contain h5{
+    color: #1D2A4D;
+    font-weight: 700;
+    font-size: 25px;
+    margin-top: 10px;
+}
+.doctors .contain h6{
+    color: #13C5DD;
+
+}
+.doctors .contain .card-body{
+    margin-left: 65px;
+}
+.doctors .contain p{
+    opacity: 0.8;
+    margin-top: 10px;
+}
+.doctors .contain .icons i{
+    border: 2px solid #13C5DD;
+    width: 40px;
+   padding: 10px 0;
+   border-radius: 40px;
+   background-color: #13C5DD;
+   margin-left: 10px;
+   color: #fff;
+   margin-top: 10px;
+}
+.doctors .contain .icons{
+    margin-left: 50px;
+}
+  
+ 
+.doctors .custom-prev {
+  position: absolute;   
+  top: 50%;            
+  left: 190px;            
+  transform: translateY(-50%);
+  background: #13C5DD;
+  color: #fff;
+  border: 2px solid #13C5DD;
+  border-radius: 25px;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.6s ease;
+  z-index: 10;  
+  
+}
+.doctors{
+    margin-bottom: 50px;
+}
+ 
+.doctors .custom-next {
+  position: absolute;
+  top: 50%;
+  right: 240px;          
+  transform: translateY(-50%);
+  background: #13C5DD;
+  color: #fff;
+  border: 2px solid #13C5DD;
+  border-radius: 25px;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.6s ease;
+  z-index: 10;
+  
+}
+
+ 
+.doctors .custom-prev i,
+.doctors .custom-next i {
+  color: #fff;
+  font-size: 20px;
+}
+
+ 
+.doctors .custom-prev:hover,
+.doctors .custom-next:hover {
+  background:  #1D2A4D;
+  border : 2px solid #1D2A4D;
+}

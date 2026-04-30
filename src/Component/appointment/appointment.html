@@ -1,0 +1,58 @@
+<section class="Appointment">
+    <div class="left">
+        <h5>Appointment</h5><hr>
+        <h6>Make An Appointment For Your Family</h6>
+        <p>Schedule your appointment easily with our doctors or medical services.
+             Choose your preferred doctor, date, and time, and receive confirmation
+              instantly. Our system ensures smooth scheduling and helps reduce waiting
+               times at the hospital.
+</p>
+               <div class="buttons">
+                <button class="button1" routerLink="/search">Find Doctor</button>
+                <button class="button2" routerLink="/appointment">  Show More</button>
+               </div>
+    </div>
+    <div class="right">
+        <form>
+            <h6>Book An Appointment</h6>
+            <select name="department" id="department" required [(ngModel)]="selectdep" name="department"> 
+                <option value="" disabled selected>Choose Department</option>
+<option value="Emergency">Emergency</option>
+<option value="Operation & Surgery">Operation & Surgery</option>
+<option value="Outpatient">Outpatient</option>
+<option value="Ambulance Service">Ambulance Service</option>
+<option value="Medicine & Pharmacy">Medicine & Pharmacy</option>
+<option value="Blood Testing">Blood Testing</option>
+<option value="Pediatrics">Pediatrics</option>
+<option value="Gynecology & Obstetrics">Gynecology & Obstetrics</option>
+<option value="Cardiology">Cardiology</option>
+<option value="Radiology">Radiology</option>
+</select>
+<select name="doctor" id="doctor" required [(ngModel)]="selectdoc" name="doctor">
+ <option value="" disabled selected>Choose Doctor</option>
+<option value="Samey Waleed">Samey Waleed</option>
+<option value="Ayman Madcor">Ayman Madcor</option>
+<option value="Ramey Hassen">Ramey Hassen</option>
+<option value="Walaa Eisa">Walaa Eisa</option>
+<option value="Eman Fathey">Eman Fathey</option>
+</select>
+<input type="text" placeholder="Your Name" required [(ngModel)]="username" name="name">
+<input type="email" placeholder="Your Email" required [(ngModel)]="usermail" name="email">
+<input type="date" placeholder="Date" required [(ngModel)]="data" name="data">
+<input type="time" placeholder="Time" required [(ngModel)]="time" name="time">
+<button (click)="loginAndCheck()">Make An Appointment</button>
+ 
+        </form>
+    </div>
+       <div class="above">
+    <button 
+  class="back-to-top" 
+  [class.show]="showBackToTop" 
+  (click)="scrollToTop()">
+ <i class="fa fa-arrow-up"></i>
+
+</button>
+
+      
+</div>
+</section>

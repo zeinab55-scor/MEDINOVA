@@ -1,0 +1,128 @@
+.contact .header h1{
+     color: #13C5DD;
+    font-size: 26px;
+    font-weight: 700;
+    margin-left: 41%;
+    margin-top: 80px;
+}
+.contact .header hr{
+     border: none;
+    height: 4px;
+    background-color:  gray;
+    width: 226px;
+    margin-left:40.7%;
+    margin-top: -4px;
+    opacity: 0.8;
+    
+}
+.contact .header h2{
+     color: #1D2A4D;
+    font-size: 45px;
+    font-weight: 700;
+    margin-left:35%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    width: 30%;
+}
+.contact .header h2 span{
+    margin-left:80px;
+}
+.address{
+    display: flex;
+    margin-left: 218px;
+}
+.location,.email,.telp{
+    background-color: #EFF5F9;
+    margin: 20px;
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+}
+.location i,.telp i,.email i{
+          border: 2px solid #13C5DD;
+    width: 60px;
+    height: 60px;
+   padding: 22px 0;
+   border-radius: 40px;
+   background-color: #13C5DD;
+   margin-left: 125px;
+   color: #fff !important;
+   margin-top: 60px;
+}
+.email h3,.location h3 ,.telp h3{
+    color: #1D2A4D;
+    font-size: 16px;
+    margin-left: 40px;
+    margin-top: 30px;
+}
+iframe{
+    border:0; 
+    margin-left: 90px;
+    margin-top: 50px;
+    position: relative;
+    margin-bottom: 400px;
+}
+.conect{
+    background-color: #fff;
+    width: 750px;
+    position: absolute;
+    top: 140%;
+    margin-left: 27%;
+       border-radius: 10px;
+}
+.back-to-top {
+    background-color: #13C5DD;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    color: #fff;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    cursor: pointer;
+     display: none;  
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    transition: opacity 0.3s;
+}
+.back-to-top.show {
+    display: flex;
+}
+.conect button{
+    background-color: #13C5DD;
+    color: #fff;
+    width: 600px;
+    height: 55px;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s ease;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 70px;
+}
+.conect button:hover{
+    letter-spacing: 1px;
+    background-color: #1D2A4D;
+}
+.conect input{
+    background-color: #EFF5F9;
+    border: none;
+    height: 56px;
+    margin: 10px;
+    border-radius: 5px;
+    width: 290px;
+
+}
+.name_email{
+    margin-top: 30px;
+    margin-left: 60px;
+}
+ textarea{
+    margin-left: 70px;
+    margin-top: 10px;
+    background-color: #EFF5F9;
+    border: none;
+    border-radius: 5px;
+ }

@@ -1,0 +1,22 @@
+ <div class="details">
+    @if(services){
+        <h1>{{services.name}}</h1>
+        <div class="card mb-3" style="max-width: 1020px;">
+  <div class="row g-0">
+   <div class="col-md-8">
+      <div class="card-body">
+         
+        <p class="card-text">{{services.information}}</p>
+        <p class="card-text">{{services.information2}}</p>
+        <p class="card-text">{{services.information3}}</p>
+
+         <button>Call Us</button>
+      </div>
+    </div>
+     <div class="col-md-4">
+      <img src="{{services.img}}" class="img-fluid rounded-start" alt="...">
+    </div>
+  </div>
+</div>
+    }
+ </div>

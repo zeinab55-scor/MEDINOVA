@@ -1,0 +1,118 @@
+<section class="find_doctors">
+<h5>EIND A DOCTOR</h5><hr>
+<h6>Find A Healthcare <span>Porfessionals</span></h6>
+<p>Find the right doctor for your needs with ease.
+Browse our experienced medical professionals across all specialties,
+ view their qualifications, and choose the doctor who’s right for you.
+ </p>
+ <div class="input-group mb-3 small-search">
+  <!-- Dropdown -->
+  <button class="btn   dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="margin-left: 400px;">
+   Department
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item"> Emergency</a></li>
+    <li><a class="dropdown-item"> Orthopedics</a></li>
+    <li><a class="dropdown-item"> Pediatrics</a></li>
+    <li><a class="dropdown-item">Neurology </a></li>
+    <li><a class="dropdown-item">Cardiology </a></li>
+
+  </ul>
+
+  <!-- Input -->
+  <input type="text" class="form-control" placeholder="Keyword" aria-label="Text input"  >
+
+  <!-- Button -->
+  <button class="btn search" type="button" style="margin-right: 500px;">
+    Search
+  </button>
+</div>
+
+   <div class="above">
+    <button 
+  class="back-to-top" 
+  [class.show]="showBackToTop" 
+  (click)="scrollToTop()">
+ <i class="fa fa-arrow-up"></i>
+
+</button>
+
+      
+</div>
+
+</section>
+
+<div class="doctors">
+    <div class="cards">
+        @for(doctor of doctorList ;track doctor.name){
+            <div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="{{doctor.img}}" class="img-fluid rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">{{doctor.name}}</h5>
+        <h6>{{doctor.specialty}}</h6>
+        <p class="card-text">{{doctor.info}}</p>
+        </div>
+    </div>
+    <hr>
+    <div class="icons">
+          <a href="" class="me-4  ">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="" class="me-4 t ">
+        <i class="fab fa-twitter"></i>
+      </a>
+       
+      <a href="" class="me-4  ">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="" class="me-4 ">
+        <i class="fab fa-linkedin"></i>
+      </a>
+    </div>
+  </div>
+</div>
+        }
+
+@if(showmore){
+        @for(doctors of doctorList2 ;track doctors.name){
+            <div class="card mb-3"  >
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="{{doctors.img}}" class="img-fluid rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">{{doctors.name}}</h5>
+        <h6>{{doctors.specialty}}</h6>
+        <p class="card-text">{{doctors.info}}</p>
+        </div>
+    </div>
+    <hr>
+    <div class="icons">
+          <a href="" class="me-4  ">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="" class="me-4 t ">
+        <i class="fab fa-twitter"></i>
+      </a>
+       
+      <a href="" class="me-4  ">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="" class="me-4 ">
+        <i class="fab fa-linkedin"></i>
+      </a>
+    </div>
+  </div>
+</div>
+        }
+}
+<button (click)="showcards()">{{showmore ? 'Show Less' : 'Show More'}}</button>
+
+
+    </div>
+</div>

@@ -1,0 +1,173 @@
+ <div class="blogdetail">
+    <div class="section1">
+        <div class="right">
+            <img src="blog-2.jpg" alt="">
+        </div>
+        <div class="left">
+<div class="input-group mb-3">
+  <input type="text" class="form-control" placeholder="Keyword" aria-label="Recipient’s username" aria-describedby="button-addon2">
+  <button class="btn  " type="button" id="button-addon2">
+    <i class="fas fa-search"></i>
+  </button>
+</div>
+<h1>CATEGORIES</h1><hr>
+@for(service of categoryList;track service.name){
+    <h2 (click)="showDetails(service)">{{service.name}}</h2>
+}
+
+        </div>
+    </div>
+       <div class="above">
+    <button 
+  class="back-to-top" 
+  [class.show]="showBackToTop" 
+  (click)="scrollToTop()">
+ <i class="fa fa-arrow-up"></i>
+
+</button>
+
+      
+</div>
+    <div class="section2">
+        <div class="right">
+            <h3>About Our Hospital And Our Services</h3>
+            <p>Welcome to [MEDINOVA], your trusted destination for high-quality healthcare. Our hospital is dedicated to providing comprehensive medical services to meet the diverse needs of our patients</p>
+            <p>With a team of highly skilled doctors, nurses, and medical professionals, we strive to deliver exceptional care in a safe and compassionate environment. Our specialists cover a wide range of medical fields, including cardiology, pediatrics, orthopedics, gynecology, endocrinology, pulmonology, neurology, radiology, and more</p>
+            <p>We are equipped with state-of-the-art medical technology, including advanced diagnostic tools, modern laboratories, and cutting-edge imaging equipment, ensuring accurate diagnosis and effective treatment. Our commitment is to provide personalized care for every patient, focusing on both physical and mental well-being</p>
+            <p>Our vision is to be a leading healthcare institution that combines professionalism, innovation, and compassion, helping our patients achieve the best possible health outcomes. Whether you are visiting for routine checkups, specialized treatments, or emergency care, our team is here to guide and support you every step of the way</p>
+            <p>At [MEDINOVA], patient safety and comfort are our top priorities. We offer 24/7 emergency services, outpatient clinics, preventive healthcare programs, and health awareness initiatives to support the community</p>
+                <div class="poster">
+  <img src="user.jpg" alt="">
+  <h6>Mostafa</h6>
+  <i class="far fa-eye text-primary me-1" style="margin-left:420px;"> </i> 
+  <p>12345</p>
+  <i class="far fa-comment text-primary me-1"></i> 
+  <p>123</p>
+
+ </div>
+        </div>
+        <div class="left">
+            <h5>RECENT POST</h5><hr>
+            <div class="card">
+                <img src="blog-1.jpg" alt="">
+                <h6 routerLink="/bloggrid">Advanced Imaging: Abdominal Scan</h6> 
+            </div>
+            <div class="card">
+                <img src="blog-2.jpg" alt="">
+                <h6 routerLink="/bloggrid">Monitoring Your Blood Pressure</h6> 
+            </div>
+            <div class="card">
+                <img src="blog-3.jpg" alt="">
+                <h6 routerLink="/bloggrid">Access Your Medical Reports Online</h6> 
+            </div>
+            <div class="card">
+                <img src="premium_photo-1702598706949-fb0653bd4e52.jpg" alt="">
+                <h6 routerLink="/bloggrid">Heart Health Check</h6> 
+            </div>
+            <div class="card">
+                 
+                <img src="premium_photo-1702599120667-d86c2eb51ada.jpg" alt=""> 
+                 
+                <h6 routerLink="/bloggrid">Blood Sugar Control</h6> 
+            </div>
+        </div>
+    </div>
+    <div class="section3">
+        <div class="right">
+            <h6>3 COMMENTS</h6><hr>
+          <div class="cards" *ngFor="let c of comments">
+  <img [src]="c.img" alt="">
+
+  <div class="left-side">
+    <h6>{{ c.user }} <span>{{ c.date }}</span></h6>
+    <p>{{ c.text }}</p>
+
+    <!-- الرد -->
+      
+         <div *ngIf="c.showReply" class="reply">
+<img src="Snapchat-1362778973.jpg" alt="" style="width: 115px; height:60px; border-radius: 30px;">
+<div class="left-side">
+     <h6>Zeinab Ebrahim <span>{{ c.date }}</span></h6>
+          <p style="width: 80%;">{{ c.reply }}</p>
+      <button (click)="deleteReply(c)">Delete</button>
+</div>
+</div>
+      
+   
+
+    <!-- الإدخال -->
+    <div *ngIf="c.showInput" class="reply-form">
+      <input #replyInput type="text">
+      <button (click)="sendReply(c, replyInput)">Send</button>
+    </div>
+
+    <!-- زرار الرد -->
+    <button *ngIf="!c.showInput" class="reply-btn"
+            (click)="c.showInput = true">
+      Reply
+    </button>
+  </div>
+</div>
+
+
+
+        </div>
+        <div class="left">
+
+<img src="blog-1.jpg" alt="">
+<div class="bottom">
+    <h6>TAG CLOUD</h6><hr>
+    <div class="tag">
+        <h6 routerLink="/bloggrid" style="width: 100px;">Respiratory</h6>
+        <h6 routerLink="/bloggrid" style="width: 125px;">Blood Pressure</h6>
+        <h6 routerLink="/bloggrid" style="width: 88px;">laboratory</h6>
+        <h6 routerLink="/bloggrid" style="width: 50px;">Child</h6>
+
+    </div>
+    <div class="tag">
+        <h6 routerLink="/bloggrid" style="width: 108px;">Heart Health </h6>
+        <h6 routerLink="/bloggrid" style="width: 119px;">Mental Health </h6>
+        <h6 routerLink="/bloggrid" style="width: 80px;">Women’s</h6>
+
+    </div>
+    <div class="tag">
+        <h6 routerLink="/bloggrid" style="width: 106px;">Blood Sugar</h6>
+        <h6 routerLink="/bloggrid" style="width: 50px;">Bone</h6>
+        <h6 routerLink="/bloggrid" style="width: 90px;">Emergency </h6>
+        <h6 routerLink="/bloggrid">Medical Reports</h6>
+
+    </div>
+      
+    <div class="tag">
+          <h6 >  Abdominal Scan</h6>
+    </div>
+</div>
+</div>
+    </div>
+    <div class="section4">
+        <div class="right">
+            <h6>LEAVE A COMMENT</h6><HR>
+<form >
+    <div class="email-name">
+        <input style="margin-left: 35px;" type="text" name="name" placeholder="Your Name" required [(ngModel)]="username">
+        <input type="email" name="email" placeholder="Your Email" required [(ngModel)]="useremail">
+
+    </div>
+    <input type="text" name="web" placeholder="Website" required [(ngModel)]="web">
+    <textarea name="comment" id="comment" placeholder="Comment" cols="95" rows="5" [(ngModel)]="comment"></textarea>
+    <button (click)=" loginandcheckup()">Leave Your Comment</button>
+</form>
+        </div>
+        <div class="left">
+            <h6>PLAN TEXT</h6><hr>
+            <div class="text">
+                <p>Welcome to [MEDINOVA], your trusted destination for high-quality healthcare. Our hospital is dedicated to providing comprehensive medical services to meet the diverse needs of our patients</p>
+                @if(showmore){
+                    <p>With a team of highly skilled doctors, nurses, and medical professionals, we strive to deliver exceptional care in a safe and compassionate environment.</p>
+                }
+                <button (click)="ReadMore()"> {{ showmore?'Read Less' :'Read More'}}</button>
+
+            </div>
+        </div>
+    </div>
+ </div>

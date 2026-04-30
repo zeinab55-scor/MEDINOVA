@@ -1,0 +1,347 @@
+.blogdetail .section1,.section2,
+.blogdetail .section3 .right .cards ,
+.blogdetail .section3 .reply,.blogdetail .section3,
+.blogdetail .section3 .left .bottom .tag,.section4{
+    display: flex;
+}
+.blogdetail .section1 img{
+    margin-top: 50px;
+    margin-left: 90px;
+}
+.blogdetail .section1 h1 {
+    color: #13C5DD;
+    font-size: 29px;
+    font-weight: 800;
+    margin-left: 50px;
+    margin-top: 20px;
+   
+}
+.blogdetail .section1 hr{
+       border: none;
+    height: 4px;
+    background-color:  gray;
+    width: 180px;
+    margin-left:10.8%;
+    margin-top: -4px;
+    opacity: 0.8;
+     margin-bottom: 20px;
+}
+.blogdetail .section1 .left h2{
+    font-size: 20px;
+    color: #1D2A4D;
+    font-weight: 700;
+margin-left: 50px;
+margin-top: 10px;
+background-color: #EFF5F9;
+padding: 10px;
+width: 400px;
+border-radius: 10px;
+cursor: pointer;
+transition: 0.5s ease;
+}
+.blogdetail .section1 .input-group .form-control{
+    margin-top: 60px;
+    height: 55px;
+    margin-left: 50px;
+    width: 300px;
+}
+.blogdetail .section1 .input-group .btn{
+height: 55px;
+margin-top: 60px;
+width: 60px;
+ background-color: #13C5DD;
+ color: #fff;
+ transition: 0.5s ease;
+}
+.blogdetail .section1 .input-group .btn:hover{
+    background-color: #1D2A4D;
+}
+.blogdetail .section1 .left h2:hover{
+    color: #13C5DD;
+}
+.blogdetail .section2   img{
+    width: 60px;
+    height: 60px;
+}
+.blogdetail .section2 .right h3{
+    color: #1D2A4D;
+    margin-top: 50px;
+    margin-left: 90px;
+    font-weight: 700;
+}
+.blogdetail .section2 .right p{
+    margin-left: 90px;
+    width: 85%;
+    opacity: 0.8;
+    margin-top: 20px;
+    letter-spacing: 1PX;
+}
+.blogdetail .section2 .left,.blogdetail .section3 .left{
+    margin-right: 150px;
+}
+.blogdetail .section2 .left h5,.section4 .right h6{
+     color: #13C5DD;
+    font-size: 20px;
+    font-weight: 700;
+     margin-top: 20px;
+      margin-left: 20px;
+}
+.blogdetail .section2 .left hr ,.section4 .right hr{
+       border: none;
+    height: 4px;
+    width: 134px;
+    background-color:  gray;
+     margin-left:4%;
+    margin-top: -4px;
+    opacity: 0.8;
+     margin-bottom: 20px;
+}
+ 
+ .blogdetail .section2 .left .card {
+    display: flex;            /* الصورة والنص جنب بعض */
+    align-items: center;      /* للنص يكون متوسّط جنب الصورة */
+    gap: 15px;                /* مسافة بين الصورة والنص */
+    width: 400px;             /* عرض الكارد */
+    margin: 20px;
+    background-color: #EFF5F9;
+    padding: 10px;
+    flex-direction: row;      /* مهم جدًا، عشان العناصر تكون أفقي */
+}
+
+ 
+.blogdetail .section2 .left .card   img {
+    width: 60px;             
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+ 
+.blogdetail .section2 .left .card   h6 {
+    margin: 0;
+    font-size: 16px;
+    color: #1D2A4D;
+    cursor: pointer;
+}
+ .section2 .poster{
+    display: flex;
+    background-color: #EFF5F9;
+    width: 780PX;
+    margin-left: 90px;
+     margin-top: 30px;
+    height: 80px;
+}
+ .section2 .poster img{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.section2 .poster h6{
+    opacity: 0.9;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+.section2 .poster i{
+    color: #13C5DD !important;
+    margin-top: 35px;
+     
+}
+.section2 .poster p{
+    margin-top: 30px !important;
+     margin-left: -1px !important;
+}
+.blogdetail .section3 .right >h6,.section4 .left h6{
+      color: #13C5DD;
+    font-size: 20px;
+    font-weight: 700;
+     margin-top: 40px;
+      margin-left: 90px;
+}
+.blogdetail .section3 .right hr,.blogdetail .section3 .left hr,.section4 .left hr{
+        border: none;
+    height: 4px;
+    width: 134px;
+    background-color:  gray;
+     margin-left:5.8%;
+    margin-top: -4px;
+    opacity: 0.8;
+     margin-bottom: 20px;
+}
+.blogdetail .section3 .right .cards img{
+    width: 90px;
+    height: 60px;
+    border-radius: 30px;
+    margin-left: 90px;
+}
+.blogdetail .section3 .right .cards h6,.blogdetail .section3 .left .bottom > h6{
+    margin-left: 20px ;
+    margin-top: 15px;
+    color: #13C5DD;
+    font-weight: 650;
+}
+.blogdetail .section3 .right .cards h6 span{
+    margin-left: 10px;
+    color: #1D2A4D;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.back-to-top {
+    background-color: #13C5DD;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    color: #fff;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    cursor: pointer;
+     display: none;  
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    transition: opacity 0.3s;
+}
+.back-to-top.show {
+    display: flex;
+}
+.blogdetail .section3 .right .cards p{
+    opacity: 0.8;
+    margin-left: 15px;
+    width: 80%;
+    margin-bottom: 20px;
+    letter-spacing: 0.4px;
+}
+.blogdetail .section3 .right .cards  button{
+    margin-left: 20px;
+    border: none;
+    font-weight: 650;
+    margin-bottom: 25px;
+    width: 60px;
+    height: 30px;
+    background-color: #EFF5F9;
+    transition: 0.8s ease;
+}
+.blogdetail .section3 .right .cards  button:hover{
+    background-color: #13C5DD;
+}
+.blogdetail .section3 .right .cards input{
+    margin-top: 15px;
+    margin-bottom: 10px;
+width: 400px;
+height: 50px;
+border-radius: 30px;
+border: 2px solid #13C5DD;
+}
+.left-side {
+  display: flex;
+  flex-direction: column;
+}
+
+.reply-btn {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
+.reply, .reply-form {
+  margin-top: 10px;
+}
+ .blogdetail .section3 .bottom .tag h6{
+    margin-left: 10px;
+    background-color: #13C5DD;
+    color: #fff;
+    width: 135px;
+    height: 40px;
+    border-radius: 10px;
+    padding-top: 9px;
+    padding-left: 5px;
+    transition: 0.8s ease;
+    cursor: pointer;
+    font-weight: 660;
+ }
+.blogdetail .section3 .bottom .tag h6:hover{
+    color: #000;
+    letter-spacing: 0.4px;
+}
+ .blogdetail .section3 .left img{
+    width: 430px;
+    margin-top: -90px;
+}
+.blogdetail .section3 .left .bottom > h6{
+    font-size: 26px;
+   }
+   .blogdetail .section4 .right{
+    background-color: #EFF5F9;
+    width: 800px;
+    padding: 1px;
+margin-left: 90px;
+margin-top: 20px;
+border-radius: 14px;
+margin-bottom: 55px;
+   }
+.section4 .right hr{
+    width: 190px;
+    margin-left: 16px;
+}
+.section4 .right input{
+    border: none;
+    background-color: #fff;
+    width: 720px;
+    height: 55px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 35px;
+     
+}
+.section4 .right .email-name input{
+    width: 350px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.section4 .right textarea{
+    border: none;
+    margin-left: 35px;
+    border-radius: 6px;
+}
+.section4 .right button,.section4 .left button{
+    border: none;
+    background-color: #13C5DD;
+    color: #fff;
+    height: 50px;
+    width: 720px;
+    border-radius: 10px;
+    margin-left: 35px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: 0.5s ease;
+}
+.section4 .right button:hover{
+    color: #000;
+}
+
+.section4 .left hr{
+    margin-left: 88px;
+    width: 110px;
+}
+.text{
+    background-color: #EFF5F9;
+    width:400px;
+   margin-left: 100px;
+    padding: 1px;
+    border-radius: 10px;
+}
+.text p{
+    opacity: 0.8;
+    margin: 20px 16px;
+}
+.section4 .left button{
+    width: 110px;
+    margin-left: 140px;
+    margin-top: -1px;
+}
+.section4 .left{
+    margin-top: -150px;
+}

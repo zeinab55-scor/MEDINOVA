@@ -1,0 +1,38 @@
+.details h1{
+    color: #1D2A4D;
+    font-size: 40px;
+    font-weight: 700;
+    margin-left: 39%;
+    margin-top: 50PX;
+}
+.details .card{
+    border: none;
+    margin-left: 50px;
+    margin-top: 40px;
+}
+.details .card img{
+    max-width:780px !important;
+    height: 467px;
+}
+.details .card p{
+    width: 92%;
+    margin-top: 10px;
+    font-size: 17px;
+    opacity: 0.9;
+    letter-spacing: 0.6px;
+}
+.details .card button{
+    border: none;
+    background-color: #13C5DD;
+    width: 600px;
+    height: 40px;
+    border-radius: 50px;
+    color: #fff;
+    transition: 0.5s ease;
+    margin-top: 50px;
+}
+.details .card button:hover{
+    color: #000;
+    height: 45px;
+}
+ 
